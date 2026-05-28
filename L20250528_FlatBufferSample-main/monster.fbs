@@ -1,0 +1,10 @@
+table Monster {
+  name:string;
+  health:int;
+exp:int;
+gold:int;
+weapon:string;
+level:int;
+}
+
+root_type Monster;
